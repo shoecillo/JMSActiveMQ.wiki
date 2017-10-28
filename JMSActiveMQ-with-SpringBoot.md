@@ -1,8 +1,9 @@
 ## JMSActiveMQ SpringBoot Example
 
-How to implementate Spring Jms with Apache ActiveMQ?
+How to implementate Spring Jms with Apache ActiveMQ? 
 
-With SpringBoot its easy 
+With SpringBoot its easy.This project have 2 modules,the writer and the reader.Both have the same dependencies.  
+Go to see the dependencies in pom.xml:
 
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
@@ -78,5 +79,5 @@ With SpringBoot its easy
 	</plugins>
 </build>
 </project>
+```
 
-Pom.xml
